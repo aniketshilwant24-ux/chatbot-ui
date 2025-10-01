@@ -1,7 +1,0 @@
-{
-  "egg": { "cal": 155, "protein": 13, "carbs": 1.1, "fat": 11 },
-  "milk": { "cal": 42, "protein": 3.4, "carbs": 5, "fat": 1 },
-  "rice": { "cal": 130, "protein": 2.7, "carbs": 28, "fat": 0.3 },
-  "chicken": { "cal": 239, "protein": 27, "carbs": 0, "fat": 14 },
-  "apple": { "cal": 52, "protein": 0.3, "carbs": 14, "fat": 0.2 }
-}
