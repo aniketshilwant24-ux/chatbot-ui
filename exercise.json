@@ -1,0 +1,20 @@
+{
+  "running_moderate_pace": { "cal": 10.0 },
+  "jogging_slow_pace": { "cal": 7.5 },
+  "cycling_vigorous": { "cal": 13.0 },
+  "swimming_laps_freestyle": { "cal": 10.0 },
+  "walking_brisk_pace": { "cal": 4.5 },
+  "weight_lifting_intense": { "cal": 6.0 },
+  "yoga_power_flow": { "cal": 3.5 },
+  "hiit_high_intensity": { "cal": 12.0 },
+  "jump_rope_fast": { "cal": 11.5 },
+  "elliptical_general": { "cal": 9.0 },
+  "rowing_vigorous": { "cal": 10.5 },
+  "boxing_punching_bag": { "cal": 7.0 },
+  "burpees_vigorous": { "cal": 14.0 },
+  "plank_hold_isometric": { "cal": 3.0 },
+  "dance_aerobics": { "cal": 8.0 },
+  "circuit_training": { "cal": 9.5 },
+  "calisthenics_pushups_etc": { "cal": 5.0 },
+  "stair_climbing_machine": { "cal": 11.0 }
+}
